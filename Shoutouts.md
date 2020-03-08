@@ -15,6 +15,15 @@ This screen lets you map shoutouts to commands in Mix It Up
 - Enter the name of the command that will be called in Mix It Up
 - If you chose *By name* you can then enter a coma delimited list of names
 
+## Order of Precedence
+- By Name
+- Founder
+- VIP
+- Premium
+- Mods
+- Subs
+- All
+
 ## Shoutout Mix It Up Parameters
 
 Shoutouts trigger the **onPrivmsg** event, and do not prevent other events tied to chat from occuring.
