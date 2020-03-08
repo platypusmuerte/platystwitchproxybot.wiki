@@ -13,7 +13,7 @@ This screen lets you map shoutouts to commands in Mix It Up
 	- Broadcaster (for when you just need to shout yourself out)
 
 - Enter the name of the command that will be called in Mix It Up
-- if you chose *By name* you can then enter a coma delimited list of names
+- If you chose *By name* you can then enter a coma delimited list of names
 
 ## Shoutout Mix It Up Parameters
 
