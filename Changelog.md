@@ -1,5 +1,8 @@
 # Changelog
 
+# 1.0.4
+- Removed the WS based channel points listener, and switched back to original implementation
+
 # 1.0.3
 - Fixed command mappings. Was using referencing the command string instead of the UUID when finding matches in MIU list of commands
 - channelPoints - known issue, the token expires sooner than expected, and doesn't use the refreshed token. Fix coming soon. Until then, in config area, resubmit Step 2 and 3, then close and open the bot to force a refresh of the token.
