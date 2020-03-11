@@ -1,4 +1,8 @@
 # Changelog
+# 1.0.9
+- Fixed null user objects when jtv is the user errors
+- Fixed adding new commands and triggers, duplicating commands and triggers
+- Channel points trigger no uses custom image if available
 
 # 1.0.4
 - Removed the WS based channel points listener, and switched back to original implementation
